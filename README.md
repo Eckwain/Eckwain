@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Eckwain
-- 👀 I’m interested in ZXC, 1000-7, поletmedaем???
+- 👀 I’m interested in ???
 - 🌱 I’m currently learning JavaScript
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
